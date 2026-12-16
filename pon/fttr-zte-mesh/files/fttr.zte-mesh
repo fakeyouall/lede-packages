@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: Apache-2.0
+'use strict';
+import { status, apply_all } from 'fttr.zte_mesh';
+
+return { 'fttr.zte-mesh': {
+ status: { call: status },
+ apply_all: { args: { serials: [] }, call: (req) => apply_all(req) }
+} };
